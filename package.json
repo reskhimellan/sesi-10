@@ -1,0 +1,22 @@
+{
+  "name": "selenium-mocha-digital-skola",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver tests using Mocha with Mochawesome reports",
+  "scripts": {
+    "xx": "mocha sesi-10.js --timeout 60000",
+    "test-parallel": "mocha sesi-10.js --parallel --recursive --timeout 60000",
+    "test-pertama": "mocha sesi-10.js --grep 'Pertama' --recursive --timeout 60000",
+    "jalanin1": "mocha sesi-10.js --recursive --timeout 60000 --reporter mochawesome",
+    "jalanin2": "start mochawesome-report\\mochawesome.html"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.17.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.4.0",
+    "mochawesome": "^7.1.3",
+    "mocha-simple-html-reporter": "^2.0.0"
+  }
+}
+
+  
